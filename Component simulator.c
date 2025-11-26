@@ -144,7 +144,7 @@ int main(){
 	}
 }
 
-
+//Here are reported 3 examples of short input sequences used to test the code
 /* first input sequence (tb2425):
 	24 0 0 -1 8 0 -8 1 0 1 -9 45 0 -45 9 -1 32 -24 -35 0 46 -54 -39 -22 -53 -47  12 11  11 45 -30 -14 -35 -25 -19 -35 -41 -61 -24 -62
 	expected output:
@@ -161,17 +161,5 @@ int main(){
 	7 1 0 -1 8 0 -8 1 0 -128 -128 -128 -128 -128 -128 -128 -128 -128 -128 -128 -128 -128 -128
 	expected output:
 	127, 127, 127, 127, 127, 127, 127
-
-*/
-
-/* fourth input sequence:
-	
-	expected output:
-
-*/
-
-/* fifth input sequence:
-
-	expected output:
 
 */
